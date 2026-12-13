@@ -1,0 +1,11 @@
+Package: mec
+Title: Bases de Dados para Ensino de Estatistica
+Version: 0.1.0
+Authors@R: person('Moises', 'Criofa', role = c('aut', 'cre'), email = 'moiseseduardocriofa2@gmai.com')
+Description: Contem bases de dados para ensino, exercicios e analise estatistica.
+License: MIT
+Encoding: UTF-8
+LazyData: true
+Depends: 
+    R (>= 3.5)
+Config/roxygen2/version: 8.1.2
