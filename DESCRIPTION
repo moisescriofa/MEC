@@ -1,9 +1,11 @@
 Package: mec
 Title: Bases de Dados para Ensino de Estatistica
 Version: 0.1.0
-Authors@R: person('Moises', 'Criofa', role = c('aut', 'cre'), email = 'moiseseduardocriofa2@gmai.com')
+Authors@R: person("Moises Eduardo", "Criofa",
+                  role = c("aut", "cre"),
+                  email = "moiseseduardocriofa2@gmail.com")
 Description: Contem bases de dados para ensino, exercicios e analise estatistica.
-License: MIT
+License: MIT + file LICENSE
 Encoding: UTF-8
 LazyData: true
 Depends: 
